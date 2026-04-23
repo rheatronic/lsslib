@@ -1,0 +1,5 @@
+.git
+.coverage
+.pytest_cache/
+build/
+.vscode/
